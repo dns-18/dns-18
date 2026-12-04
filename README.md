@@ -43,17 +43,14 @@ A full-stack writing / blogging platform — my strongest project. Authenticatio
 
 ## Open Source Contributions
 
-My next milestone is **3–5 meaningful merged external PRs** — maintainer-merged work in other people's repositories, not commit count. **2 merged so far.**
+My next milestone is **3–5 meaningful merged external PRs** — maintainer-merged work in other people's repositories, not commit count. **1 merged so far.**
 
 | Pull request | Repository | Status |
 |---|---|---|
-| [DevFlow #16](https://github.com/Neet2516/DevFlow/pull/16) — fix(graph-engine): avoid mutating DAG dependencies in diff | Neet2516/DevFlow | ✅ Merged by maintainer (Aug 12, 2026) |
 | [devFind #1288](https://github.com/shyamtawli/devFind/pull/1288) — Add SEO metadata | shyamtawli/devFind | 🕐 Open, awaiting maintainer review |
-| [CHT Core #11467](https://github.com/medic/cht-core/pull/11467) — Add CONTACT constant to DOC_TYPES | medic/cht-core | ❌ Closed unmerged (Nov 13, 2026) — stale auto-close |
 | [open-design #9403](https://github.com/nexu-io/open-design/pull/9403) — fix(daemon): merge bundled marketplace translations | nexu-io/open-design | 🕐 Open, approved by reviewer, awaiting QA / maintainer merge |
 | [models.dev #14203](https://github.com/anomalyco/models.dev/pull/14203) — feat(providers): add OpenDesign | anomalyco/models.dev | 🕐 Open, awaiting maintainer review |
 | [critique #941](https://github.com/BistaDinesh03/critique/pull/941) — Frontend: add a copy-results-link action to the results page | BistaDinesh03/critique | ✅ Merged by maintainer (Dec 1, 2026) |
-| DevFlow #14 — Swagger / OpenAPI docs | Neet2516/DevFlow | 🛠️ Implementation ready locally, PR not yet opened |
 
 ---
 
