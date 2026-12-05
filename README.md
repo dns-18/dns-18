@@ -43,7 +43,7 @@ A full-stack writing / blogging platform — my strongest project. Authenticatio
 
 ## Open Source Contributions
 
-My next milestone is **3–5 meaningful merged external PRs** — maintainer-merged work in other people's repositories, not commit count. **2 merged so far.**
+My next milestone is **3–5 meaningful merged external PRs** — maintainer-merged work in other people's repositories, not commit count. **3 merged so far.**
 
 | Pull request | Repository | Status |
 |---|---|---|
@@ -52,6 +52,7 @@ My next milestone is **3–5 meaningful merged external PRs** — maintainer-mer
 | [open-design #9403](https://github.com/nexu-io/open-design/pull/9403) — fix(daemon): merge bundled marketplace translations | nexu-io/open-design | 🕐 Open, approved by reviewer, awaiting QA / maintainer merge |
 | [models.dev #14203](https://github.com/anomalyco/models.dev/pull/14203) — feat(providers): add OpenDesign | anomalyco/models.dev | 🕐 Open, awaiting maintainer review |
 | [critique #941](https://github.com/BistaDinesh03/critique/pull/941) — Frontend: add a copy-results-link action to the results page | BistaDinesh03/critique | ✅ Merged by maintainer (Dec 1, 2026) |
+| [simple-invoicing #1399](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1399) — fix(frontend): hide GST rate until an item is selected | nikhilb2/simple-invoicing-free-gst-billing-software | ✅ Merged by maintainer (Dec 4, 2026) |
 
 ---
 
