@@ -31,7 +31,7 @@ Ask me about **React, JavaScript, frontend development, and UI**.
 
 ## ⭐ Featured Project — AppScribe
 
-<a href="https://app-scribe-dns.vercel.app/"><img src="assets/appscribe.png" alt="AppScribe — blogging platform homepage" /></a>
+<a href="https://app-scribe-dns.vercel.app/"><img src="assets/Screenshot%202026-12-27%20234611.png" alt="AppScribe — Your thoughts. your words. acid-lime hero" /></a>
 
 A full-stack writing / blogging platform — my strongest project. Authentication with role-based access, an Appwrite database with file storage, and a self-hosted rich-text editor. Two feature PRs shipped and merged: a full UI remake, and a self-hosted TinyMCE editor replacing the cloud-key setup.
 
