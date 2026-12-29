@@ -50,7 +50,6 @@ My next milestone is **3–5 meaningful merged external PRs** — maintainer-mer
 | [DevFlow #16](https://github.com/Neet2516/DevFlow/pull/16) — fix(graph-engine): avoid mutating DAG dependencies in diff | Neet2516/DevFlow | ✅ Merged by maintainer (Aug 12, 2026) |
 | [devFind #1288](https://github.com/shyamtawli/devFind/pull/1288) — Add SEO metadata | shyamtawli/devFind | 🕐 Open, awaiting maintainer review |
 | [open-design #9403](https://github.com/nexu-io/open-design/pull/9403) — fix(daemon): merge bundled marketplace translations | nexu-io/open-design | 🕐 Open, approved by reviewer, awaiting QA / maintainer merge |
-| [models.dev #14203](https://github.com/anomalyco/models.dev/pull/14203) — feat(providers): add OpenDesign | anomalyco/models.dev | 🕐 Open, awaiting maintainer review |
 | [critique #941](https://github.com/BistaDinesh03/critique/pull/941) — Frontend: add a copy-results-link action to the results page | BistaDinesh03/critique | ✅ Merged by maintainer (Dec 1, 2026) |
 | [simple-invoicing #1399](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1399) — fix(frontend): hide GST rate until an item is selected | nikhilb2/simple-invoicing-free-gst-billing-software | ✅ Merged by maintainer (Dec 4, 2026) |
 
@@ -60,9 +59,6 @@ My next milestone is **3–5 meaningful merged external PRs** — maintainer-mer
 
 | | |
 |---|---|
-| Total contributions | **209** (Apr 10, 2024 – present, checked Nov 6) |
-| Current streak | **3 days** (Nov 3 – Nov 5, checked Nov 6) |
-| Longest streak | **6 days** (Oct 7 – Oct 12, 2025) |
 | Achievements visible | **Pull Shark, Quickdraw** |
 | Focus | **React, TypeScript, JavaScript, Tailwind CSS** |
 
@@ -72,7 +68,7 @@ My next milestone is **3–5 meaningful merged external PRs** — maintainer-mer
 
 See the full, always-up-to-date graph on my [GitHub profile](https://github.com/dns-18) — it is GitHub's own contribution graph, so it never depends on a third-party image service.
 
-> Note: the old activity-graph, trophy, and github-readme-stats images were removed previously because their public Vercel deployments returned HTTP 402 / 503. They are not re-added here, to avoid reintroducing broken images. The text table above and the streak card are kept instead.
+> Note: the old activity-graph, trophy, and github-readme-stats images were removed previously because their public Vercel deployments returned HTTP 402 / 503. They are not re-added here, to avoid reintroducing broken images. The focus summary above and the streak card are kept instead.
 
 ---
 
@@ -188,15 +184,25 @@ Badges below show technologies used in my projects and coursework. They are not 
 
 ---
 
+## Certifications
+
+- **Oracle Cloud Infrastructure Certified AI Foundations Associate** — Oracle
+- **Oracle Agentic AI Foundations Associate** — Oracle
+- **HackerRank Frontend Developer (React)** — [Verify certificate](https://www.hackerrank.com/certificates/5cca01168b3b)
+
+---
+
 ## Problem Solving & Achievements
 
 <p>
   <a href="https://leetcode.com/u/dns_18/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://www.codechef.com/users/dhruv_seth_12"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
   <a href="https://www.hackerrank.com/@sethdhruv927"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
+  <a href="https://codeforces.com/profile/dns-18"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
 </p>
 
-- **LeetCode (`dns_18`):** Rank 545,892 (checked 4 Nov 2026), C++ 281 · C 6 · JavaScript 5 problems by language, 200 Days Badge 2026. No total solved number is shown here, because the live profile total could not be verified from the profile page alone — see the live LeetCard below for the current count.
+- **LeetCode (`dns_18`):** 200 Days Badge 2026 — see the live LeetCard below for the current solved count and contest rating.
+- **Codeforces (`dns-18`):** [codeforces.com/profile/dns-18](https://codeforces.com/profile/dns-18)
 - **CodeChef (`dhruv_seth_12`):** 1 star, 75 problems solved, 9 rated contests in the rating graph.
 - **GitHub achievements visible:** Pull Shark, Quickdraw.
 
@@ -209,7 +215,7 @@ Badges below show technologies used in my projects and coursework. They are not 
   <img src="https://leetcard.jacoblin.cool/dns_18?ext=contest" alt="LeetCode Contest Rating" />
 </p>
 
-> The custom card above is a static snapshot checked 4 Nov 2026. The LeetCard images below it are live and update automatically. If a live card ever renders broken, the static card above still shows.
+> The custom card above is a static snapshot. The LeetCard images below it are live and update automatically. If a live card ever renders broken, the static card above still shows.
 
 ---
 
